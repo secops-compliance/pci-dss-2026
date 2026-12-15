@@ -1,0 +1,7 @@
+wazuh:
+  output_type: files
+  dashboard: "File Integrity Monitoring"
+  agent_id: "{{PCI_WAZUH_AGENT_ID}}"
+  actions:
+    capture_screenshot: true
+    download_pdf: false
